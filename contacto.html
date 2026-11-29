@@ -1,217 +1,221 @@
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio</title>
-    <!-- TIPOGRAFIA MONTSERRAT -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-    <!-- TIPOGRAFIA LATO -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-    <!-- Estilos -->
-    <link rel="stylesheet" type="text/css" href="css/kit.css">
-    <link rel="stylesheet" href="css/pages/contacto.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio</title>
+  <!-- TIPOGRAFIA MONTSERRAT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <!-- TIPOGRAFIA LATO -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <!-- Estilos -->
+  <link rel="stylesheet" type="text/css" href="css/kit.css">
+  <link rel="stylesheet" href="css/pages/contacto.css">
 </head>
 
 <body>
-    <header class="header">
-        <div class="container-header">
-            <div class="header__img">
-                <img src="img/logo/logo-modo-claro.svg" alt="Umar woods">
-            </div>
-            <div class="header__menu">
-                <input class="checkbox-menu" type="checkbox" id="menu">
-                <div class="header__menu--icon">
-                    <label for="menu">
-                        <img src="img/iconos/menu.svg"alt="menú">
-                    </label>
-                </div>
-            </div>
-            <nav class="nav">
-                <div class="nav__close--icon">
-                    <label for="menu">
-                        <img src="img/iconos/close.svg" alt="Cerrar">
-                    </label>
-                </div>
-                <ul class="nav__list">
-                    <li class="nav__item"><a href="index.html" class="nav__link">Inicio</a></li>
-                    <li class="nav__item"><a href="productos.html" class="nav__link">Productos</a></li>
-                    <li class="nav__item"><a href="servicios.html" class="nav__link">Servicios</a></li>
-                    <li class="nav__item"><a href="nosotros.html" class="nav__link">Nosotros</a></li>
-                    <li class="nav__item"><a href="contacto.html" class="nav__link">Contacto</a></li>
-                </ul>
-            </nav>
+  <header class="header">
+    <div class="container-header">
+      <div class="header__img">
+        <img src="img/logo/logo-modo-claro.svg" alt="Umar woods">
+      </div>
+      <div class="header__menu">
+        <input class="checkbox-menu" type="checkbox" id="menu">
+        <div class="header__menu--icon">
+          <label for="menu">
+            <img src="img/iconos/menu.svg" alt="menú">
+          </label>
         </div>
-    </header>
-
-      <h1>Formulario de contacto - UMAR WOODS</h1>
-      
-      <form class="formNegocio" id="formNegocio">
-        
-        <fieldset>
-          
-          <legend>Datos de contacto</legend>
-
-            <div class= "campo">
-              <label for="nombre">Nombre Completo</label>
-              <input id="nombre" type="text" placeholder="Ej. Juan Pérez" required minlength="3" >
-            </div>
-
-            <div class="campo">
-              <label for="email">Correo electrónico</label>
-              <input id="email" type="email" placeholder="ejemplo@correo.com" required>
-            </div>
-
-            <div class="campo">
-              <label for="telefono">Número de teléfono</label>
-              <input id="telefono" type="tel" placeholder="3001234567" required pattern="3[0-9]{9}" title="Debe comenzar en 3 y exactamente 10 dígitos ">
-            </div>
-            
-            <div class="campo">
-              <label for="medio">¿Cómo prefieres que te contactemos?</label>
-              <select name="medio" id="medio" required>
-                <option value="">Seleccione una opción</option>
-                <option value="whatsapp">WhatsApp</option>
-                <option value="llamada">Llamada telefónica</option>
-                <option value="correo">Correo electrónico</option>
-              </select>
-            </div>
-          
-        </fieldset>
-
-        <fieldset>
-
-          <legend>Motivo de la consulta</legend>
-
-          <div class="campo">
-            <label for="motivo">¿Qué necesitas?</label>
-            <select name="motivo" id="motivo" required>
-              <option value="">Selecciona un motivo</option>
-              <option value="cotizacion">Solicitar una cotización.</option>
-              <option value="diseño">Diseño de muebles personalizados.</option>
-              <option value="fabricacion">Fabricación de muebles.</option>
-              <option value="asesoria">Asesoría sobre materiales y acabados.</option>
-              <option value="productos">Consultar productos disponibles.</option>
-              <option value="tiempo">Consultar tiempos de entrega.</option>
-              <option value="otro">Otro tipo de consulta.</option>
-            </select>
-          </div>
-
-          <div class= campo>
-            <label for="servicio">¿Qué producto o servicio te intersa?</label>
-            <input id="servicio" type="text" placeholder="Ej. Escritorio de mesa personalizado" required>
-          </div>
-          
-        </fieldset>
-
-        <fieldset>
-
-          <legend>Detalles de tu proyecto</legend>
-
-          <div class="campo">
-            <label for="descripcion">Descripción del proyecto</label>
-            <textarea name="descripcion" id="descripcion" placeholder="Cuentanos que mueble deseas, como te gustaría que fuera y que características debería tener..." rows="5" required></textarea>
-          </div>
-
-          <div class="campo">
-            <p>Dimensiones aproximadas (en centímetros)</p>
-        
-            <div class="dimensiones">
-
-              <div class="opcion">
-                  <label for="ancho">Ancho (cm)</label>
-                  <input type="number" id="ancho" placeholder="Ej. 120" required pattern="[0-9]{1,3}">
-              </div>
-      
-              <div class="opcion">
-                  <label for="alto">Alto (cm)</label>
-                  <input type="number" id="alto" placeholder="Ej. 120" required pattern="[0-9]{1,3}">
-              </div>
-      
-              <div class="opcion">
-                  <label for="fondo">Fondo (cm)</label>
-                  <input type="number" id="fondo" placeholder="Ej.120" required pattern="[0-9]{1,3}">
-              </div>
-
-            </div>
-          </div>
-
-          <div class="campo">
-            <label for="material">Material de preferencia</label>
-            <select id="material" name="material" required>
-              <option value="" disabled selected>Selecciona un material </option>
-              <option value="pino">Madera de pino</option>
-              <option value="roble">Madera de roble</option>
-              <option value="cedro">Madera de cedro</option>
-              <option value="nogal">Madera de nogal</option>
-              <option value="melamina">Melamina</option>
-              <option value="otro">Otro material</option>
-              <option value="sin-preferencia">No tengo preferencia</option>
-            </select>
-          </div>
-
-          <div class="campo">
-            <label for="presupuesto">¿Cuál es tu presupuesto inicial?</label>
-            <select id="presupuesto" name="presupuesto" required>
-              <option value="" disabled selected>Selecciona tu presupuesto</option>          
-              <option value="menos-500">Menos de $500.000</option>          
-              <option value="500-1000">$500.000 - $1.000.000</option>          
-              <option value="1000-2000">$1.000.000 - $2.000.000</option>          
-              <option value="2000-3500">$2.000.000 - $3.500.000</option>          
-              <option value="mas-3500">Más de $3.500.000</option>         
-              <option value="por-definir">Aún no tengo un presupuesto definido</option>
-            </select>
-            
-          </div>
-
-          <div class="campo">
-            <label for="fecha">Fecha aprox. de realización</label>
-            <input type="date" id="fecha" name="fecha" placeholder="dd/mm/aaaa">
-          </div>
-
-          <div class="campo">
-            <label for="img">Imagen de referencia (opcional)</label>
-            <input type="file" id="img" name="img" accept="image/*">
-
-
-          <small>Puedes adjuntar una imagen de referencia</small>
-            
-          </div>
-
-        </fieldset>
-
-        <fieldset class="grupo"> 
-            
-            <legend>Autorización de datos</legend>
-            
-            <p>Autorizo el tratamiento de mis datos personales
-              para los fines relacionados con mi inscripción
-              y los procesos de formación.</p>
-
-            <label class="autorizacion">
-              <input type="checkbox" id="autorizacion" class="btn" name="terminos" value="acepto" required>Acepto el tratamientio de mis datos personales
+      </div>
+      <nav class="nav">
+        <ul class="nav__list">
+          <div class="nav__close--icon">
+            <label for="menu">
+              <img src="img/iconos/close.svg" alt="Cerrar">
             </label>
-            
-        </fieldset>
+          </div>
+          <li class="nav__item"><a href="index.html" class="nav__link">Inicio</a></li>
+          <li class="nav__item"><a href="productos.html" class="nav__link">Productos</a></li>
+          <li class="nav__item"><a href="servicios.html" class="nav__link">Servicios</a></li>
+          <li class="nav__item"><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+          <li class="nav__item"><a href="contacto.html" class="nav__link">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-        <button class="btn" type="sumbit">Enviar consulta</button>
-        
-      </form>
-      
-    </main>
-  
-    <footer class="footer">
-        <p>© 2026 - Todos los derechos reservados</p>
-    </footer>
-  
+  <h1>Formulario de contacto - UMAR WOODS</h1>
+
+  <form class="formNegocio" id="formNegocio">
+
+    <fieldset>
+
+      <legend>Datos de contacto</legend>
+
+      <div class="campo">
+        <label for="nombre">Nombre Completo</label>
+        <input id="nombre" type="text" placeholder="Ej. Juan Pérez" required minlength="3">
+      </div>
+
+      <div class="campo">
+        <label for="email">Correo electrónico</label>
+        <input id="email" type="email" placeholder="ejemplo@correo.com" required>
+      </div>
+
+      <div class="campo">
+        <label for="telefono">Número de teléfono</label>
+        <input id="telefono" type="tel" placeholder="3001234567" required pattern="3[0-9]{9}"
+          title="Debe comenzar en 3 y exactamente 10 dígitos ">
+      </div>
+
+      <div class="campo">
+        <label for="medio">¿Cómo prefieres que te contactemos?</label>
+        <select name="medio" id="medio" required>
+          <option value="">Seleccione una opción</option>
+          <option value="whatsapp">WhatsApp</option>
+          <option value="llamada">Llamada telefónica</option>
+          <option value="correo">Correo electrónico</option>
+        </select>
+      </div>
+
+    </fieldset>
+
+    <fieldset>
+
+      <legend>Motivo de la consulta</legend>
+
+      <div class="campo">
+        <label for="motivo">¿Qué necesitas?</label>
+        <select name="motivo" id="motivo" required>
+          <option value="">Selecciona un motivo</option>
+          <option value="cotizacion">Solicitar una cotización.</option>
+          <option value="diseño">Diseño de muebles personalizados.</option>
+          <option value="fabricacion">Fabricación de muebles.</option>
+          <option value="asesoria">Asesoría sobre materiales y acabados.</option>
+          <option value="productos">Consultar productos disponibles.</option>
+          <option value="tiempo">Consultar tiempos de entrega.</option>
+          <option value="otro">Otro tipo de consulta.</option>
+        </select>
+      </div>
+
+      <div class=campo>
+        <label for="servicio">¿Qué producto o servicio te intersa?</label>
+        <input id="servicio" type="text" placeholder="Ej. Escritorio de mesa personalizado" required>
+      </div>
+
+    </fieldset>
+
+    <fieldset>
+
+      <legend>Detalles de tu proyecto</legend>
+
+      <div class="campo">
+        <label for="descripcion">Descripción del proyecto</label>
+        <textarea name="descripcion" id="descripcion"
+          placeholder="Cuentanos que mueble deseas, como te gustaría que fuera y que características debería tener..."
+          rows="5" required></textarea>
+      </div>
+
+      <div class="campo">
+        <p>Dimensiones aproximadas (en centímetros)</p>
+
+        <div class="dimensiones">
+
+          <div class="opcion">
+            <label for="ancho">Ancho (cm)</label>
+            <input type="number" id="ancho" placeholder="Ej. 120" required pattern="[0-9]{1,3}">
+          </div>
+
+          <div class="opcion">
+            <label for="alto">Alto (cm)</label>
+            <input type="number" id="alto" placeholder="Ej. 120" required pattern="[0-9]{1,3}">
+          </div>
+
+          <div class="opcion">
+            <label for="fondo">Fondo (cm)</label>
+            <input type="number" id="fondo" placeholder="Ej.120" required pattern="[0-9]{1,3}">
+          </div>
+
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="material">Material de preferencia</label>
+        <select id="material" name="material" required>
+          <option value="" disabled selected>Selecciona un material </option>
+          <option value="pino">Madera de pino</option>
+          <option value="roble">Madera de roble</option>
+          <option value="cedro">Madera de cedro</option>
+          <option value="nogal">Madera de nogal</option>
+          <option value="melamina">Melamina</option>
+          <option value="otro">Otro material</option>
+          <option value="sin-preferencia">No tengo preferencia</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="presupuesto">¿Cuál es tu presupuesto inicial?</label>
+        <select id="presupuesto" name="presupuesto" required>
+          <option value="" disabled selected>Selecciona tu presupuesto</option>
+          <option value="menos-500">Menos de $500.000</option>
+          <option value="500-1000">$500.000 - $1.000.000</option>
+          <option value="1000-2000">$1.000.000 - $2.000.000</option>
+          <option value="2000-3500">$2.000.000 - $3.500.000</option>
+          <option value="mas-3500">Más de $3.500.000</option>
+          <option value="por-definir">Aún no tengo un presupuesto definido</option>
+        </select>
+
+      </div>
+
+      <div class="campo">
+        <label for="fecha">Fecha aprox. de realización</label>
+        <input type="date" id="fecha" name="fecha" placeholder="dd/mm/aaaa">
+      </div>
+
+      <div class="campo">
+        <label for="img">Imagen de referencia (opcional)</label>
+        <input type="file" id="img" name="img" accept="image/*">
+
+
+        <small>Puedes adjuntar una imagen de referencia</small>
+
+      </div>
+
+    </fieldset>
+
+    <fieldset class="grupo">
+
+      <legend>Autorización de datos</legend>
+
+      <p>Autorizo el tratamiento de mis datos personales
+        para los fines relacionados con mi inscripción
+        y los procesos de formación.</p>
+
+      <label class="autorizacion">
+        <input type="checkbox" id="autorizacion" class="btn" name="terminos" value="acepto" required>Acepto el
+        tratamientio de mis datos personales
+      </label>
+
+    </fieldset>
+
+    <button class="btn" type="sumbit">Enviar consulta</button>
+
+  </form>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 - Todos los derechos reservados</p>
+  </footer>
+
 </body>
 
 </html>
