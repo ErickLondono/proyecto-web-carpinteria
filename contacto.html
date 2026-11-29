@@ -51,33 +51,33 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="main">
-  
+
     <h1>Formulario de contacto - UMAR WOODS</h1>
-  
+
     <form class="formNegocio" id="formNegocio">
-  
+
       <fieldset>
-  
+
         <legend>Datos de contacto</legend>
-  
+
         <div class="campo">
           <label for="nombre">Nombre Completo</label>
           <input id="nombre" type="text" placeholder="Ej. Juan Pérez" required minlength="3">
         </div>
-  
+
         <div class="campo">
           <label for="email">Correo electrónico</label>
           <input id="email" type="email" placeholder="ejemplo@correo.com" required>
         </div>
-  
+
         <div class="campo">
           <label for="telefono">Número de teléfono</label>
           <input id="telefono" type="tel" placeholder="3001234567" required pattern="3[0-9]{9}"
             title="Debe comenzar en 3 y exactamente 10 dígitos ">
         </div>
-  
+
         <div class="campo">
           <label for="medio">¿Cómo prefieres que te contactemos?</label>
           <select name="medio" id="medio" required>
@@ -87,13 +87,13 @@
             <option value="correo">Correo electrónico</option>
           </select>
         </div>
-  
+
       </fieldset>
-  
+
       <fieldset>
-  
+
         <legend>Motivo de la consulta</legend>
-  
+
         <div class="campo">
           <label for="motivo">¿Qué necesitas?</label>
           <select name="motivo" id="motivo" required>
@@ -107,48 +107,48 @@
             <option value="otro">Otro tipo de consulta.</option>
           </select>
         </div>
-  
+
         <div class=campo>
           <label for="servicio">¿Qué producto o servicio te intersa?</label>
           <input id="servicio" type="text" placeholder="Ej. Escritorio de mesa personalizado" required>
         </div>
-  
+
       </fieldset>
-  
+
       <fieldset>
-  
+
         <legend>Detalles de tu proyecto</legend>
-  
+
         <div class="campo">
           <label for="descripcion">Descripción del proyecto</label>
           <textarea name="descripcion" id="descripcion"
             placeholder="Cuentanos que mueble deseas, como te gustaría que fuera y que características debería tener..."
             rows="5" required></textarea>
         </div>
-  
+
         <div class="campo">
           <p>Dimensiones aproximadas (en centímetros)</p>
-  
+
           <div class="dimensiones">
-  
+
             <div class="opcion">
               <label for="ancho">Ancho (cm)</label>
               <input type="number" id="ancho" placeholder="Ej. 120" required pattern="[0-9]{1,3}">
             </div>
-  
+
             <div class="opcion">
               <label for="alto">Alto (cm)</label>
               <input type="number" id="alto" placeholder="Ej. 120" required pattern="[0-9]{1,3}">
             </div>
-  
+
             <div class="opcion">
               <label for="fondo">Fondo (cm)</label>
               <input type="number" id="fondo" placeholder="Ej.120" required pattern="[0-9]{1,3}">
             </div>
-  
+
           </div>
         </div>
-  
+
         <div class="campo">
           <label for="material">Material de preferencia</label>
           <select id="material" name="material" required>
@@ -162,7 +162,7 @@
             <option value="sin-preferencia">No tengo preferencia</option>
           </select>
         </div>
-  
+
         <div class="campo">
           <label for="presupuesto">¿Cuál es tu presupuesto inicial?</label>
           <select id="presupuesto" name="presupuesto" required>
@@ -174,48 +174,66 @@
             <option value="mas-3500">Más de $3.500.000</option>
             <option value="por-definir">Aún no tengo un presupuesto definido</option>
           </select>
-  
+
         </div>
-  
+
         <div class="campo">
           <label for="fecha">Fecha aprox. de realización</label>
           <input type="date" id="fecha" name="fecha" placeholder="dd/mm/aaaa">
         </div>
-  
+
         <div class="campo">
           <label for="img">Imagen de referencia (opcional)</label>
           <input type="file" id="img" name="img" accept="image/*">
-  
-  
+
+
           <small>Puedes adjuntar una imagen de referencia</small>
-  
+
         </div>
-  
+
       </fieldset>
-  
+
       <fieldset class="grupo">
-  
+
         <legend>Autorización de datos</legend>
-  
+
         <p>Autorizo el tratamiento de mis datos personales
           para los fines relacionados con mi inscripción
           y los procesos de formación.</p>
-  
+
         <label class="autorizacion">
           <input type="checkbox" id="autorizacion" class="btn" name="terminos" value="acepto" required>Acepto el
           tratamientio de mis datos personales
         </label>
-  
+
       </fieldset>
-  
+
       <button class="btn" type="sumbit">Enviar consulta</button>
-  
+
     </form>
 
   </main>
 
   <footer class="footer">
-    <p>© 2026 - Todos los derechos reservados</p>
+    <div class="container-footer">
+      <div class="footer__img">
+        <img src="img/logo/logo-modo-oscuro.svg" alt="umar woods">
+      </div>
+      <div class="footer__content">
+        <ul>
+          <h3>Contacto</h3>
+          <li><img src="img/iconos/telefono.svg" alt=""><a href="https://wa.me/573013105819">301 3105819</a></li>
+          <li><img src="img/iconos/email.svg" alt=""><a href="mailto:oalm1228@gmail.com">oalm1228@gmail.com</a></li>
+          <li><img src="img/iconos/chat.svg" alt=""><a href="contacto.html">¡Dejanos un mensaje!</a></li>
+        </ul>
+        <ul>
+          <h3>Atención</h3>
+          <li>Lunes a viernes</li>
+          <li>8:00 a.m - 7:00 p.m</li>
+        </ul>
+      </div>
+    </div>
+    <p>© 2026 Umar Woods - Todos los derechos reservados.</p>
   </footer>
 
 </body>
