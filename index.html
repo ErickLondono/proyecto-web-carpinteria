@@ -19,6 +19,8 @@
     <!-- Estilos -->
     <link rel="stylesheet" type="text/css" href="css/kit.css">
     <link rel="stylesheet" type="text/css" href="css/pages/index.css">
+    <!-- SCRIPT JS -->
+    <script src="js/index.js" defer></script>
 </head>
 
 <body>
@@ -31,7 +33,7 @@
                 <input class="checkbox-menu" type="checkbox" id="menu">
                 <div class="header__menu--icon">
                     <label for="menu">
-                        <img src="img/iconos/menu.svg"alt="menú">
+                        <img src="img/iconos/menu.svg" alt="menú">
                     </label>
                 </div>
             </div>
@@ -60,6 +62,46 @@
                         y estilo a cada rincón.</p>
                     <a class="hero__btn btn" href="">Conoce nuestro trabajo ➜</a>
                 </div>
+            </div>
+        </section>
+        <section class="carousel">
+            <h2>Productos destacados</h2>
+            <div id="carousel" class="carousel__container">
+                <article class="carousel__slide">
+                    <img src="img/carrusel/cama.webp" alt="cama flotante">
+                    <div class="carousel__content">
+                        <h3>Cama flotante</h3>
+                    </div>
+                </article>
+                <article class="carousel__slide">
+                    <img src="img/carrusel/espejo.webp" alt="espejo cuerpo entero macizo">
+                    <div class="carousel__content">
+                        <h3>Espejo cuerpo entero macizo</h3>
+                    </div>
+                </article>
+                <article class="carousel__slide">
+                    <img src="img/carrusel/lampara.webp" alt="lámpara jaula de rombos colgante">
+                    <div class="carousel__content">
+                        <h3>Lámpara jaula de rombos colgante</h3>
+                    </div>
+                </article>
+                <article class="carousel__slide">
+                    <img src="img/carrusel/mesa.webp" alt="mesa base trineo">
+                    <div class="carousel__content">
+                        <h3>Mesa base trineo</h3>
+                    </div>
+                </article>
+            </div>
+
+            <button id="prev-btn" class="carousel__button carousel__button--prev">
+                &lt;
+            </button>
+
+            <button id="next-btn" class="carousel__button carousel__button--next">
+                &gt;
+            </button>
+            <div class="container__btn">
+                <a href="productos.html" class="carousel__btn btn">Ver más productos</a>
             </div>
         </section>
         <section class="why-choose-us">
