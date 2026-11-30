@@ -1,0 +1,112 @@
+.main {
+    width: 100%;
+    padding: var(--spacing-3xl) var(--spacing-md);
+    margin: var(--spacing-xl) auto;
+}
+
+.nosotros-intro {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.nosotros-etiqueta {
+    display: block;
+    color: var(--color-secondary);
+    font-family: var(--font-heading);
+    font-size: var(--font-size-md);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: var(--spacing-sm);
+}
+
+.nosotros-intro h1 {
+    max-width: 780px;
+    font-family: var(--font-heading);
+    font-size: var(--font-size-4xl);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.nosotros-intro p {
+    max-width: 700px;
+    color: var(--color-text-muted);
+    font-size: var(--font-size-lg);
+    line-height: 1.8;
+    margin-bottom: var(--spacing-lg);
+}
+
+
+/* =================================
+   2. TARJETAS DE VALORES
+================================= */
+
+.nosotros-valores {
+    max-width: 1200px;
+    margin: var(--spacing-2xl) auto 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-lg);
+}
+
+.nosotros-card {
+    flex: 1 1 280px;
+    padding: var(--spacing-lg);
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+}
+
+.nosotros-numero {
+    display: block;
+    color: var(--color-secondary);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+}
+
+.nosotros-card h2 {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-xl);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.nosotros-card p {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-md);
+    line-height: 1.7;
+}
+
+/* =================================
+   3. RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+
+    .nosotros {
+        padding: var(--spacing-2xl) var(--spacing-md);
+    }
+
+    .nosotros-intro h1 {
+        font-size: var(--font-size-3xl);
+    }
+
+    .nosotros-intro p {
+        font-size: var(--font-size-md);
+        line-height: 1.6;
+    }
+
+    .nosotros-valores {
+        margin-top: var(--spacing-xl);
+        gap: var(--spacing-md);
+    }
+
+    .nosotros-card {
+        flex-basis: 100%;
+    }
+
+}
