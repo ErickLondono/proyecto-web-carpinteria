@@ -50,38 +50,59 @@ El sitio estará compuesto por cinco páginas principales, todas conectadas medi
 - [x] Crear el archivo `kit.css`.
 - [x] Verificar los enlaces del menú.
 - [x] Unificar el header y footer.
-- [ ] Verificar los recursos de las carpetas `css/` e `img/`.
+- [x] Verificar los recursos de las carpetas `css/` e `img/`.
 
 ### 2. Diseño y estilos CSS
 - [x] Definir colores y tipografías.
 - [x] Crear estilos globales y botones.
-- [ ] Crear estilos para tarjetas.
+- [x] Crear estilos para tarjetas.
 - [x] Completar los componentes del kit CSS.
-- [ ] Implementar diseño responsive.
-- [ ] Verificar visualización a 360 px.
+- [x] Implementar diseño responsive.
+- [x] Verificar visualización a 360 px.
 
 ### 3. Desarrollo de páginas
 
 **Erick Londoño**
-- [ ] Desarrollar Inicio.
+- [x] Desarrollar Inicio.
 - [ ] Desarrollar catálogo de Productos.
 
 **Cristian Jiménez**
-- [ ] Desarrollar Servicios y sus tarjetas.
-- [ ] Crear formulario de Contacto.
-- [ ] Incorporar información e imágenes correspondientes.
+- [x] Desarrollar Servicios y sus tarjetas.
+- [x] Crear formulario de Contacto.
+- [x] Incorporar información e imágenes correspondientes.
 
 **Dilan Vásquez**
 - [ ] Desarrollar Nosotros.
 - [ ] Incorporar historia, valores e información del emprendimiento.
 
 ### 4. Revisión y publicación
-- [ ] Terminar al menos dos páginas con contenido real.
-- [ ] Agregar atributos `alt` a las imágenes.
+- [x] Terminar al menos dos páginas con contenido real.
+- [x] Agregar atributos `alt` a las imágenes.
 - [ ] Verificar responsive a 360 px.
-- [ ] Comprobar imágenes, enlaces y funcionamiento.
+- [x] Comprobar imágenes, enlaces y funcionamiento.
 - [x] Publicar y verificar GitHub Pages.
 - [ ] Cada integrante debe tener al menos un commit propio.
+
+## 💬 Comentarios del cliente 
+
+### Cristian Jiménez:
+
+### Página de contacto
+
+1. Organización y presentación: El formulario está bien organizado por secciones, facilita el diligenciamiento y mantiene una buena relación con la imagen del negocio.
+
+2. Información solicitada: Los campos permiten conocer aspectos importantes del proyecto, como las dimensiones, el material de preferencia y el presupuesto aproximado del cliente.
+
+3. Funcionamiento y validaciones: Las validaciones ayudan a evitar información incompleta o incorrecta. Como mejora futura, se propone implementar el envío directo de las solicitudes para gestionarlas desde el negocio.
+
+### Página de servicios
+
+1. Organización: Los servicios están bien organizados y la información es clara y fácil de entender.
+
+2. Diseño visual: El diseño es atractivo, transmite profesionalismo y representa muy bien la identidad de UMAR WOODS.
+
+3. Navegación: La página es sencilla de recorrer y permite encontrar la información sin complicaciones.
+
 
 ## Navegación del sitio
 
