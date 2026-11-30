@@ -171,6 +171,60 @@ body:has(.checkbox-menu:checked) {
     text-decoration: none;
 }
 
+/*  ------ HEADER QUERIES ----- */
+
+@media (min-width: 768px) {
+
+    .nav {
+        position: relative;
+        width: auto;
+        height: 100%;
+        animation: none;
+    }
+
+    .nav__link {
+        position: relative;
+    }
+
+    .nav__link::before {
+        content: "";
+        display: inline-block;
+        position: absolute;
+        bottom: calc(var(--spacing-sm) * -1);
+        width: 0;
+        height: 4px;
+        background-color: var(--color-secondary-hover);
+        transition: width 0.3s ease;
+    }
+
+    .nav__link:hover::before {
+        width: 100%;
+    }
+
+    .nav__link:hover {
+        color: var(--color-secondary-hover);
+    }
+
+    .header:has(input[type="checkbox"]:checked) .nav  {
+    display: none;
+    }
+
+    .header:has(input[type="checkbox"]:not(:checked)) .nav {
+    display: block;
+    }
+
+    .nav__list {
+        flex-direction: row;
+        justify-content: center;
+        gap: var(--spacing-xl);
+    }
+
+    .header__menu--icon label, .nav__close--icon label {
+    display: none;
+    }
+}
+
+
 /* Footer */
 .footer {
     margin-top: auto;
@@ -230,6 +284,22 @@ body:has(.checkbox-menu:checked) {
     margin-top: var(--spacing-md);
     padding: var(--spacing-sm);
     border-top: 1px solid var(--color-surface);
+}
+
+
+/*  ------ FOOTER QUERIES ----- */
+
+@media (min-width: 768px) { 
+
+    .footer__content {
+        flex-direction: row;
+        gap: var(--spacing-2xl);
+    }
+
+    .footer p {
+    text-align: start;
+}
+
 }
 
 
