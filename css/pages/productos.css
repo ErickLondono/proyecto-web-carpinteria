@@ -85,10 +85,16 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: var(--spacing-sm);
     margin-top: var(--spacing-md);
     color: var(--color-surface);
     background-color: var(--color-forest);
     font-size: var(--font-size-lg)
+}
+
+.section-zone__title img {
+    width: 35px;
+    height: 35px;
 }
 
 .section-zone__container-products {
