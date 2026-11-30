@@ -44,3 +44,69 @@
     font-size: var(--font-size-md);
     line-height: 1.5;
 }
+
+/* ------ SECTION CATEGORY ------ */
+
+.section-category {
+    max-width: 1200px;
+    margin: var(--spacing-md) auto;
+}
+
+.section-category__title {
+    width: 100%;
+    height: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(#0006, #000c), url(../../img/productos/dormitorio/dormitorio.webp);
+    background-position: center;
+    background-size: cover;
+    color: var(--color-surface);
+}
+
+.section-category__title h3 {
+    font-size: var(--font-size-3xl);
+    text-transform: uppercase;
+}
+
+.section-category__title--sala {
+    background-image: linear-gradient(#0006, #000c), url(../../img/productos/sala/sala.webp);
+    background-position: center;
+}
+
+.section-category__title--baño {
+    background-image: linear-gradient(#0006, #000c), url(../../img/productos/baño/baño.webp);
+    background-position: right;
+}
+
+.section-zone__title {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: var(--spacing-md);
+    color: var(--color-surface);
+    background-color: var(--color-forest);
+    font-size: var(--font-size-lg)
+}
+
+.section-zone__container-products {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+    padding: var(--spacing-sm);
+    margin-top: var(--spacing-md);
+}
+
+.section-zone__item {
+    max-width: 400px;
+    height: 360px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.section-zone__item img {
+    width: 100%;
+    height: 100%;
+}
