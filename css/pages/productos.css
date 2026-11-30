@@ -1,7 +1,15 @@
+/* ------ SECTION HERO ----- */
+
 .hero {
     position: relative;
     min-height: 380px;
     overflow: hidden;
+}
+
+.container-hero {
+    max-width: 1200px;
+    height: 100%;
+    margin: auto;
     display: flex;
     align-items: center;
 }
@@ -27,7 +35,8 @@
 .hero__content {
     position: relative;
     z-index: 2;
-
+    display: flex;
+    flex-direction: column;
     width: 100%;
     padding: 24px;
 
@@ -38,11 +47,45 @@
     font-size: var(--font-size-3xl);
     line-height: 1.5;
     margin-bottom: 16px;
+    text-wrap: balance;
 }
 
 .hero__content p {
     font-size: var(--font-size-md);
     line-height: 1.5;
+}
+
+/* ------ SECTION HERO QUERIES ----- */
+
+@media (min-width: 768px) {
+    .hero {
+        height: 900px;
+        
+    }
+
+    .hero__content {
+       align-items: center;
+    }
+
+
+    .hero__content h1 {
+        font-size: var(--font-size-4xl);
+    }
+
+    .hero__content p {
+        font-size: var(--font-size-lg);
+    }
+
+}
+
+@media (min-width: 1024px) {
+    .hero__content h1 {
+          font-size: var(--font-size-5xl);
+    }
+
+    .hero__content p {
+        font-size: var(--font-size-xl);
+    }
 }
 
 /* ------ SECTION CATEGORY ------ */
@@ -64,7 +107,7 @@
     color: var(--color-surface);
 }
 
-.section-category__title h3 {
+.section-category__title h2 {
     font-size: var(--font-size-3xl);
     text-transform: uppercase;
 }
@@ -99,20 +142,54 @@
 
 .section-zone__container-products {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(auto, 400px);
+    justify-content: center;
     gap: var(--spacing-md);
     padding: var(--spacing-sm);
     margin-top: var(--spacing-md);
 }
 
 .section-zone__item {
-    max-width: 400px;
-    height: 360px;
-    border-radius: 5px;
+    border-radius: 8px;
     overflow: hidden;
 }
 
 .section-zone__item img {
     width: 100%;
     height: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* ------ SECTION CATEGORY  QUERIES------ */
+
+@media (min-width: 768px) {
+    .section-zone__container-products {
+        
+        grid-template-columns: repeat(2, minmax(auto, 400px));
+    }
+     .section-zone__item {
+        width: 100%;
+        
+    }
+}
+
+@media (min-width: 1024px) {
+    .section-zone__container-products {
+        grid-template-columns: repeat(3, 1fr);
+    }
+   
+    .section-category__title { 
+        height: 600px;
+        border-radius: 8px;
+    }
+
+    .section-category__title h2 {
+    font-size: var(--font-size-4xl);
+    text-transform: uppercase;
+}
+.section-zone__title { 
+    border-radius: 8px;
+}
+
 }

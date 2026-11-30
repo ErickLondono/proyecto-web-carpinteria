@@ -75,6 +75,9 @@
     .hero__text {
         font-size: var(--font-size-xl);
     }
+    .hero__btn { 
+        padding: var(--spacing-md) var(--spacing-lg);
+    }
 }
 
 /* ---------------- */
@@ -205,7 +208,15 @@
 }
 
 @media (min-width: 1024px) {
-
+    .carousel__btn {
+        width: 100%;
+        border-radius: 0;
+        margin: 0;
+        padding: var(--spacing-md);
+    }
+    .carousel__btn:hover {
+        background-color: var(--color-accent);
+    }
 
     .carousel__button {
         padding: var(--spacing-xl);
@@ -230,7 +241,7 @@
 
     .why-choose-us {
         max-width: 1200px;
-        margin: auto;
+        margin: var(--spacing-lg) auto;
         min-height: 300px;
         padding: var(--spacing-lg);
     }
@@ -279,5 +290,30 @@
         border-radius: 50%;
         background-color: var(--color-forest);
     }
+
+     /* ------  SECTION WHY-CHOOSE-US QUERIES ------ */
+
+    @media (min-width: 768px) {
+
+        .why-choose-us__flex {
+            flex-direction: row;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .why-choose-us__card {
+            flex: 1 1 300px;
+        }
+
+    }
+
+      @media (min-width: 1024px) {
+
+        .why-choose-us__card {
+            height: 280px;
+        }
+
+    }
+    
 
     /* ---------------- */
