@@ -139,30 +139,3 @@
 }
 
 
-/* =================================
-   5. RESPONSIVE
-================================= */
-
-@media (max-width: 600px) {
-
-    .servicios-intro {
-        padding: var(--spacing-2xl) var(--spacing-md);
-    }
-
-    .servicios-intro h1 {
-        font-size: var(--font-size-3xl);
-    }
-
-    .servicios-contenido h2 {
-        font-size: var(--font-size-2xl);
-    }
-
-    .servicio-card {
-        max-width: 100%;
-        flex-basis: 100%;
-    }
-
-    .servicios-contacto h2 {
-        font-size: var(--font-size-2xl);
-    }
-}
