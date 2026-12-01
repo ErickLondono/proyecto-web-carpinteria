@@ -7,7 +7,7 @@
     /* Marca */
     --color-primary: #3B2A20;
     --color-primary-hover: #2A1D15;
-    --color-secondary: #B77945;
+    --color-secondary: #d98e51;
     --color-secondary-hover: #9A6335;
     --color-accent: #66745B;
     --color-forest: #1F2819;          
@@ -320,7 +320,7 @@ body:has(.checkbox-menu:checked) {
 }
 
 
-
+/* ANIMACIÓN PARA EL MENÚ DESPEGABLE */
 @keyframes desplazamiento {
     from {
         transform: translateX(100%);

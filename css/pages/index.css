@@ -74,10 +74,7 @@
 
     .hero__text {
         font-size: var(--font-size-xl);
-    }
-    .hero__btn { 
-        padding: var(--spacing-md) var(--spacing-lg);
-    }
+    } 
 }
 
 /* ---------------- */
@@ -219,7 +216,7 @@
     }
 
     .carousel__button {
-        padding: var(--spacing-xl);
+        padding: var(--spacing-md);
     }
 
     .carousel__container img {
@@ -227,7 +224,7 @@
     }
 
     .carousel__content {
-    padding: var(--spacing-lg);
+    padding: var(--spacing-md);
 
     }
 
@@ -259,6 +256,7 @@
 
     .why-choose-us__flex {
         display: flex;
+        height: 100%;
         flex-direction: column;
         gap: var(--spacing-md);
         line-height: 1.5;
@@ -307,7 +305,7 @@
 
     }
 
-      @media (min-width: 1024px) {
+    @media (min-width: 1024px) {
 
         .why-choose-us__card {
             height: 280px;
@@ -315,5 +313,4 @@
 
     }
     
-
     /* ---------------- */
