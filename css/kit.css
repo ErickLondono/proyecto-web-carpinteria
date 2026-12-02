@@ -248,7 +248,7 @@ body:has(.checkbox-menu:checked) {
 
 .footer__content {
     display: flex;
-    gap: var(--spacing-md);
+    gap: var(--spacing-sm);
     flex-direction: column;
 }
 
@@ -294,6 +294,7 @@ body:has(.checkbox-menu:checked) {
 
     .footer__content {
         flex-direction: row;
+        align-items: center;
         gap: var(--spacing-2xl);
     }
 
