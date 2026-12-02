@@ -208,7 +208,7 @@
     background-position: center;
     background-size: cover;
     color: var(--color-surface);
-    scroll-margin-top: 100px;
+    scroll-margin-top: 200px;
 }
 
 .section-category__title h2 {
@@ -237,7 +237,7 @@
     color: var(--color-surface);
     background-color: var(--color-forest);
     font-size: var(--font-size-lg);
-    scroll-margin-top: 100px;
+    scroll-margin-top: 250px;
 }
 
 .section-zone__title img {
