@@ -85,6 +85,9 @@ body {
 /* header */
 
 .header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
     padding: var(--spacing-md);
     background-color: var(--color-surface);
     border-bottom: 1px solid var(--color-border);

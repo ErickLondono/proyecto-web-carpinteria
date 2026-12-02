@@ -92,7 +92,7 @@
 
 .catalog-nav {
     position: sticky;
-    top: 0;
+    top: 150px;
     background-color: var(--color-forest);
     height: 80px;
     overflow: auto;
