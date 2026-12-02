@@ -81,7 +81,7 @@ El sitio estará compuesto por cinco páginas principales, todas conectadas medi
 - [x] Verificar responsive a 360 px.
 - [x] Comprobar imágenes, enlaces y funcionamiento.
 - [x] Publicar y verificar GitHub Pages.
-- [c] Cada integrante debe tener al menos un commit propio.
+- [x] Cada integrante debe tener al menos un commit propio.
 
 ## 💬 Comentarios del cliente 
 
