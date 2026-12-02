@@ -64,7 +64,7 @@ El sitio estará compuesto por cinco páginas principales, todas conectadas medi
 
 **Erick Londoño**
 - [x] Desarrollar Inicio.
-- [ ] Desarrollar catálogo de Productos.
+- [x] Desarrollar catálogo de Productos.
 
 **Cristian Jiménez**
 - [x] Desarrollar Servicios y sus tarjetas.
@@ -72,16 +72,16 @@ El sitio estará compuesto por cinco páginas principales, todas conectadas medi
 - [x] Incorporar información e imágenes correspondientes.
 
 **Dilan Vásquez**
-- [ ] Desarrollar Nosotros.
-- [ ] Incorporar historia, valores e información del emprendimiento.
+- [x] Desarrollar Nosotros.
+- [x] Incorporar historia, valores e información del emprendimiento.
 
 ### 4. Revisión y publicación
 - [x] Terminar al menos dos páginas con contenido real.
 - [x] Agregar atributos `alt` a las imágenes.
-- [ ] Verificar responsive a 360 px.
+- [x] Verificar responsive a 360 px.
 - [x] Comprobar imágenes, enlaces y funcionamiento.
 - [x] Publicar y verificar GitHub Pages.
-- [ ] Cada integrante debe tener al menos un commit propio.
+- [c] Cada integrante debe tener al menos un commit propio.
 
 ## 💬 Comentarios del cliente 
 
@@ -102,6 +102,34 @@ El sitio estará compuesto por cinco páginas principales, todas conectadas medi
 2. Diseño visual: El diseño es atractivo, transmite profesionalismo y representa muy bien la identidad de UMAR WOODS.
 
 3. Navegación: La página es sencilla de recorrer y permite encontrar la información sin complicaciones.
+
+4. ### Erick Londoño:
+
+5. ### Página de Inicio
+
+6. Me gusta la presentación inicial de UMAR WOODS, ya que permite identificar fácilmente nuestro negocio y conocer la actividad de la carpintería.
+
+7. Considero que la organización visual de la página es adecuada y permite que los visitantes conozcan nuestros productos y servicios de una manera sencilla.
+
+8. La página transmite una imagen profesional de nuestro negocio y mantiene una buena relación entre los colores, las imágenes y la identidad de la marca.
+
+9. ### Página de productos
+
+10. Me parece adecuada la forma en que se presentan nuestros productos, ya que las imágenes permiten apreciar mejor los trabajos que realizamos.
+
+11. La organización del catálogo facilita que los clientes puedan explorar las diferentes opciones y conocer los productos disponibles.
+
+12. Considero que las descripciones y la presentación visual ayudan a transmitir la calidad y el cuidado que ponemos en cada uno de nuestros trabajos.
+
+13. ### Dilan Vasquez
+
+14. ### Página de nosotros
+
+15. Me gusta que esta sección permita conocer mejor la identidad de UMAR WOODS y lo que representa nuestro trabajo como carpintería.
+
+16. Considero que destacar aspectos como la calidad artesanal, el diseño personalizado y el compromiso responsable transmite confianza a nuestros clientes.
+
+17. La presentación es clara y organizada, y permite comunicar de manera sencilla nuestra dedicación y compromiso con cada proyecto.
 
 
 ## Navegación del sitio
