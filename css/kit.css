@@ -15,6 +15,7 @@
     /* Superficies y texto */
     --color-background: #F5F0E8;
     --color-surface: #FFFFFF;
+    --color-surface-opaque: #FFFFFF33;
     --color-text: #242321;
     --color-text-muted: #6B645C;      
     --color-border: #E3DACB;
@@ -53,6 +54,8 @@
     --radius-sm: 6px;
     --radius-md: 12px;
     --shadow-card: 0 4px 12px rgba(0,0,0,.08);
+
+    scroll-behavior: smooth;
 }
 
 /* =================================

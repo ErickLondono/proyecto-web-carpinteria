@@ -1,5 +1,4 @@
 
-
 const carrusel = document.getElementById("carousel");
 const avanzar = document.getElementById("next-btn");
 const retroceder = document.getElementById("prev-btn");

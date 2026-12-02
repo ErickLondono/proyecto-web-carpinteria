@@ -21,6 +21,8 @@
     <!-- Estilos -->
     <link rel="stylesheet" type="text/css" href="css/kit.css">
     <link rel="stylesheet" type="text/css" href="css/pages/productos.css">
+    <!-- SCRIPT JS -->
+    <script src="js/productos.js" defer></script>
 </head>
 
 <body>
@@ -71,14 +73,103 @@
                 <div class="hero__overlay"></div>
             </div>
         </section>
+        <!-- nav-category -->
+        <nav class="catalog-nav" aria-label="Categoría de productos">
+        <ul class="catalog-nav__list">
+            <li class="catalog-nav__item">
+                <input type="checkbox" id="category-bedroom">
 
+                    <a data-checkbox="category-bedroom" class="catalog-nav__link" href="#bedroom">Dormitorio</a>
+                <div class="catalog-nav__content">
+                    <ul>
+                        <li>
+                            <a href="#beds">
+                                Camas
+                                <img src="img/iconos/productos/dormitorio/cama.svg" alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#night-tables">
+                                Mesas noche
+                                <img src="img/iconos/productos/dormitorio/mesa-noche.svg" alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#lights">
+                                Luces
+                                <img src="img/iconos/productos/dormitorio/lampara.svg" alt="">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="catalog-nav__item">
+                <input type="checkbox" id="category-living-room">
+
+                    <a data-checkbox ="category-living-room" class="catalog-nav__link" href="#living-room">Sala</a>
+
+                <div class="catalog-nav__content">
+                    <ul>
+                        <li>
+                            <a href="#shelves">
+                                Estanterías
+                                <img src="img/iconos/productos/sala/estanteria.svg" alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#coffee-tables">
+                                Mesas centro
+                                <img src="img/iconos/productos/sala/mesa-centro.svg" alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#sofas">
+                                Sofás
+                                <img src="img/iconos/productos/sala/sofa.svg" alt="">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </li>
+
+            <li class="catalog-nav__item">
+                <input type="checkbox" id="category-bathroom">
+
+                    <a data-checkbox ="category-bathroom" id="category-link" class="catalog-nav__link" href="#bathroom">Baño</a>
+
+                <div class="catalog-nav__content">
+                    <ul>
+                        <li>
+                            <a href="#towel-hooks">
+                                Colgadores
+                                <img src="img/iconos/productos/baño/colgador.svg" alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#mirrors">
+                                Espejos
+                                <img src="img/iconos/productos/baño/espejo.svg" alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#cabinets">
+                                Gabinetes
+                                <img src="img/iconos/productos/baño/gabinete.svg" alt="">
+                            </a>
+                            </li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </nav>
+        <!-- ---------- -->
         <section class="section-category section-category--dormitorio">
-            <div class="section-category__title section-category__title--dormitorio">
-                <h2 id="productos">Dormitorio</h2>
+            <div id="bedroom" class="section-category__title section-category__title--dormitorio">
+                <h2>Dormitorio</h2>
             </div>
             <div class="section-zone">
 
-                <div class="section-zone__title">
+                <div id="beds" class="section-zone__title">
                     <img src="img/iconos/productos/dormitorio/cama.svg" alt="">
                     <h3>Camas (simples,dobles,flotantes)</h3>
                 </div>
@@ -102,7 +193,7 @@
 
             <div class="section-zone">
 
-                <div class="section-zone__title">
+                <div id="night-tables" class="section-zone__title">
                     <img src="img/iconos/productos/dormitorio/mesa-noche.svg"  alt="">
                     <h3>Mesas de noche</h3>
                 </div>
@@ -126,7 +217,7 @@
 
             <div class="section-zone">
 
-                <div class="section-zone__title">
+                <div id="lights" class="section-zone__title">
                     <img src="img/iconos/productos/dormitorio/lampara.svg"  alt="">
                     <h3>Lámparas</h3>
                 </div>
@@ -150,12 +241,12 @@
         </section>
 
         <section class="section-category section-category--sala">
-            <div class="section-category__title section-category__title--sala">
+            <div id="living-room" class="section-category__title section-category__title--sala">
                 <h2 id="productos">Sala de estar</h2>
             </div>
             <div class="section-zone">
 
-                <div class="section-zone__title">
+                <div id="shelves" class="section-zone__title">
                     <img src="img/iconos/productos/sala/estanteria.svg"  alt="">
                     <h3>Estanterías</h3>
                 </div>
@@ -179,7 +270,7 @@
 
             <div class="section-zone">
 
-                <div class="section-zone__title">
+                <div id="coffee-tables" class="section-zone__title">
                     <img src="img/iconos/productos/sala/mesa-centro.svg" alt="">
                     <h3>mesas centro</h3>
                 </div>
@@ -203,7 +294,7 @@
 
             <div class="section-zone">
 
-                <div class="section-zone__title">
+                <div id="sofas" class="section-zone__title">
                     <img src="img/iconos/productos/sala/sofa.svg"  alt="">
                     <h3>sofás</h3>
                 </div>
@@ -227,12 +318,12 @@
         </section>
 
         <section class="section-category section-category--baño">
-            <div class="section-category__title section-category__title--baño">
+            <div id="bathroom" class="section-category__title section-category__title--baño">
                 <h2 id="productos">Baño</h2>
             </div>
             <div class="section-zone">
 
-                <div class="section-zone__title">
+                <div id="towel-hooks" class="section-zone__title">
                     <img src="img/iconos/productos/baño/colgador.svg"  alt="">
                     <h3>Colgadores</h3>
                 </div>
@@ -256,7 +347,7 @@
 
             <div class="section-zone">
 
-                <div class="section-zone__title">
+                <div id="mirrors" class="section-zone__title">
                     <img src="img/iconos/productos/baño/espejo.svg"  alt="">
                     <h3>Espejos</h3>
                 </div>
@@ -280,7 +371,7 @@
 
             <div class="section-zone">
 
-                <div class="section-zone__title">
+                <div id="cabinets" class="section-zone__title">
                     <img src="img/iconos/productos/baño/gabinete.svg"  alt="">
                     <h3>Gabinetes</h3>
                 </div>
