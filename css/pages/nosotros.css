@@ -11,7 +11,7 @@
 
 .nosotros-etiqueta {
     display: block;
-    color: var(--color-secondary);
+    color: var(--color-primary);
     font-family: var(--font-heading);
     font-size: var(--font-size-md);
     font-weight: 700;
@@ -24,7 +24,7 @@
     max-width: 780px;
     font-family: var(--font-heading);
     font-size: var(--font-size-4xl);
-    color: var(--color-primary);
+    color: var(--color-text);
     margin-bottom: var(--spacing-md);
 }
 
@@ -36,6 +36,13 @@
     margin-bottom: var(--spacing-lg);
 }
 
+.btn--primary {
+  background-color: var(--color-primary)
+}
+
+.btn--primary:hover{
+  background-color: var(--color-secondary-hover);
+}
 
 /* =================================
    2. TARJETAS DE VALORES
@@ -62,7 +69,7 @@
 
 .nosotros-numero {
     display: block;
-    color: var(--color-secondary);
+    color: var(--color-primary);
     font-family: var(--font-heading);
     font-weight: 700;
     margin-bottom: var(--spacing-md);
